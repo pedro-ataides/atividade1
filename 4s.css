@@ -1,0 +1,44 @@
+.nar{background-color: rgb(14, 11, 27);
+height: 105vh   ;}
+
+
+.pnky{position: absolute;
+    top: 445%;
+    left: 10%;
+}
+
+.jem{color: aliceblue;
+font-family: sans-serif;
+font-size: 50px;
+position: absolute;
+top: 455%;
+left: 65%}
+
+.okts{color: aliceblue;
+font-family: sans-serif;
+font-size: 27px;
+position: absolute;
+top: 466%;
+left: 65%}
+
+    .bach{background-color: rgba(255, 255, 255, 0.006);;
+        color:#d6a046 ;
+    border: 1px solid #d6a046;
+font-family: sans-serif;
+font-size: 16px;
+height: 50px;
+width: 150px;
+position: absolute;
+top: 496%;
+left: 65%;
+}
+
+
+
+    .bach:hover{background-color: rgb(255, 255, 255);;
+        transition: 0.5s;
+    border: 0px solid #d6a046; 
+    
+}
+
+

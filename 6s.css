@@ -1,0 +1,101 @@
+.ani{background-color:  rgb(14, 11, 27);
+height: 95vh;}
+
+.mark{
+    border: 1px solid #212529;
+height: 300px;
+width: 1250px;
+position: relative;
+left: 10%}
+
+.chorl{position: absolute;
+left: 25px;
+top: 30px;}
+
+.igr{color: aliceblue;
+font-family:sans-serif;
+font-size: 14px;
+position: absolute;
+left: 300px;
+top: 60px;}
+.min7{color: aliceblue;
+font-family:sans-serif;
+font-size: 36px;
+position: absolute;
+left: 300px;
+top: 100px;}
+
+.segt{color: aliceblue;
+font-family:sans-serif;
+font-size: 14px;
+position: absolute;
+left: 300px;
+top: 210px;}
+
+.any{display: inline-block;
+position: relative;
+top: 110px;
+left: 1100px;
+width: 60px;
+height: 60px;
+background-color: rgba(223, 223, 223, 0.075);;
+border-radius: 50%;
+margin-left: 30px;}
+
+.mark:hover{background-color: #212529;
+  border: 0px solid;
+transition: 0.5s;}
+
+.mark:hover .min7{color: #d6a046; transition: 0.5s;}
+
+.mark:hover .any{background-color: #d6a046; transition: 0.5s;}
+
+.mark2{
+    border: 0.5px  solid #212529;
+height: 300px;
+width: 1250px;
+position: relative;
+top: 5%;
+left: 10%}
+
+.chorl2{position: absolute;
+left: 25px;
+top: 30px;}
+
+.igr2{color: aliceblue;
+font-family:sans-serif;
+font-size: 14px;
+position: absolute;
+left: 300px;
+top: 60px;}
+.min72{color: aliceblue;
+font-family:sans-serif;
+font-size: 36px;
+position: absolute;
+left: 300px;
+top: 100px;}
+
+.segt2{color: aliceblue;
+font-family:sans-serif;
+font-size: 14px;
+position: absolute;
+left: 300px;
+top: 210px;}
+
+.any2{display: inline-block;
+position: relative;
+top: 110px;
+left: 1100px;
+width: 60px;
+height: 60px;
+background-color: rgba(223, 223, 223, 0.075);;
+border-radius: 50%;
+margin-left: 30px;}
+
+.mark2:hover{background-color: #212529;
+  border: 0px solid;
+transition: 0.5s;}
+
+.mark2:hover .min72{color: #d6a046; transition: 0.5s;}
+
+.mark2:hover .any2{background-color: #d6a046; transition: 0.5s;}
